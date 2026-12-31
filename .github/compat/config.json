@@ -1,0 +1,11 @@
+{
+  "slug": "embed-activities-for-educaplay",
+  "tests": [
+    {
+      "title": "Juego incrustado",
+      "block": "embed-activities-for-educaplay/block",
+      "attributes": { "url": "https://www.educaplay.com/game/1-demo.html" },
+      "visible": "iframe[src='https://www.educaplay.com/game/1-demo.html']"
+    }
+  ]
+}
